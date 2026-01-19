@@ -1,6 +1,6 @@
 # mcp-learning-memory
 
-> Memory that learns from your feedback.
+> Memory that adapts to your feedback.
 
 [![Tests](https://img.shields.io/badge/tests-81%20passed-brightgreen)](https://github.com/nulone/mcp-learning-memory)
 [![MCP](https://img.shields.io/badge/MCP-compatible-blue)]()

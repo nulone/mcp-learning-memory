@@ -1,7 +1,7 @@
 {
   "name": "mcp-learning-memory",
   "version": "0.2.0",
-  "description": "MCP server for AI agent memory that learns from feedback",
+  "description": "MCP server for AI agent memory that adapts to feedback",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
