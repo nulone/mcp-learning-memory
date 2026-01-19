@@ -1,0 +1,47 @@
+{
+  "name": "mcp-learning-memory",
+  "version": "0.2.0",
+  "description": "MCP server for AI agent memory that learns from feedback",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "memory",
+    "ai",
+    "agent",
+    "learning",
+    "claude",
+    "anthropic",
+    "model-context-protocol",
+    "persistent-memory",
+    "feedback",
+    "llm",
+    "context"
+  ],
+  "author": "nulone",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nulone/mcp-learning-memory"
+  },
+  "homepage": "https://github.com/nulone/mcp-learning-memory#readme",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}
