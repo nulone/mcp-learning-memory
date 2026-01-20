@@ -2,7 +2,7 @@
 
 > Memory that adapts to your feedback.
 
-[![Tests](https://img.shields.io/badge/tests-81%20passed-brightgreen)](https://github.com/nulone/mcp-learning-memory)
+[![CI](https://github.com/nulone/mcp-learning-memory/actions/workflows/ci.yml/badge.svg)](https://github.com/nulone/mcp-learning-memory/actions)
 [![MCP](https://img.shields.io/badge/MCP-compatible-blue)]()
 [![License](https://img.shields.io/badge/license-MIT-green)]()
 
